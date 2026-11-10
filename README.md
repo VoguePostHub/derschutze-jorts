@@ -8,3 +8,6 @@ https://derschutzestore.fr/jacket/
  https://derschutzestore.fr/jeans/
 # derschutze jorts 
 https://derschutzestore.fr/jorts/
+# social media account
+# tumblr
+https://www.tumblr.com/stylecorner/832605891263135744/derschutze-boutique-modern-fashion-and-unique?source=share
