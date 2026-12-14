@@ -11,3 +11,9 @@ https://derschutzestore.fr/jorts/
 # social media account
 # tumblr
 https://www.tumblr.com/stylecorner/832605891263135744/derschutze-boutique-modern-fashion-and-unique?source=share
+
+# derschutze t shirt
+https://www.tumblr.com/stylecorner/832605891263135744/derschutze-boutique-modern-fashion-and-unique?source=share
+
+# Sweats à Capuche Derschutze
+https://derschutzestore.fr/hoodie/
